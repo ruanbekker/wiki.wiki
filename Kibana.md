@@ -1,0 +1,50 @@
+## Kibana
+
+### Kibana Queries:
+
+Match specific fields:
+
+```
+geoip.src_ip.country: "South Africa"
+```
+
+Exclude specific fields:
+
+```
+NOT ipv4.protocol_name: "UDP"
+```
+
+IPv4 Length Up to 128:
+
+```
+ipv4.length: [128 TO *]
+```
+
+IPv4 Length from and to:
+
+```
+ipv4.length: [128 TO 400]
+```
+
+Multi Matches:
+
+```
+geoip.src_ip.country: "South Africa" AND ipv4.src_ip: "10.20.30.40" AND ipv4.length: [128 TO 400]
+```
+
+Grouping:
+
+```
+(ipv4.protocol_name: "UDP" OR ipv4.protocol_name: "ICMP") AND ipv4.length: [128 TO 400]
+```
+
+Match and Exclude with `-`:
+
+```
+ipv4.protocol_name: "UDP" OR ipv4.protocol_name: "ICMP" -"Durban" -"Upington"
+```
+
+### References:
+
+- https://www.elastic.co/guide/en/beats/packetbeat/current/kibana-queries-filters.html
+- http://lucene.apache.org/core/3_5_0/queryparsersyntax.html
