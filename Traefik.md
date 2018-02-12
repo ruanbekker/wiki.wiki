@@ -89,3 +89,7 @@ networks:
   traefik_traefik:
     external: true
 ```
+
+## Dependencies:
+
+- [Syslog Server](https://www.digitalocean.com/community/tutorials/how-to-centralize-logs-with-rsyslog-logstash-and-elasticsearch-on-ubuntu-14-04)
