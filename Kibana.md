@@ -44,6 +44,12 @@ Match and Exclude with `-`:
 ipv4.protocol_name: "UDP" OR ipv4.protocol_name: "ICMP" -"Durban" -"Upington"
 ```
 
+Boolean:
+
+```
+NOT error.message: "some error message"
+```
+
 ### References:
 
 - https://www.elastic.co/guide/en/beats/packetbeat/current/kibana-queries-filters.html
