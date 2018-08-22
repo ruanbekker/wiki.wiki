@@ -48,3 +48,4 @@ ipv4.protocol_name: "UDP" OR ipv4.protocol_name: "ICMP" -"Durban" -"Upington"
 
 - https://www.elastic.co/guide/en/beats/packetbeat/current/kibana-queries-filters.html
 - http://lucene.apache.org/core/3_5_0/queryparsersyntax.html
+- https://www.cheatography.com/swaglord/cheat-sheets/kibana/
