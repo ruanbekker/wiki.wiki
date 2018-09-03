@@ -50,6 +50,12 @@ Boolean:
 NOT error.message: "some error message"
 ```
 
+Mix AND with AND NOT:
+
+```
+ticket.group_id_name:"Ops" AND ticket.status_name:"Open" AND NOT ticket.deleted:true
+```
+
 ### References:
 
 - https://www.elastic.co/guide/en/beats/packetbeat/current/kibana-queries-filters.html
