@@ -56,6 +56,12 @@ Mix AND with AND NOT:
 ticket.group_id_name:"Ops" AND ticket.status_name:"Open" AND NOT ticket.deleted:true
 ```
 
+Nginx Access Logs:
+
+```
+nginx.access.response_code:[200 TO 301] AND nginx.access.geoip.country_iso_code:ZA AND -nginx.access.url:*.css?* AND -nginx.access.url:*.js?* AND -nginx.access.url:\/ AND -nginx.access.url:\/wp-login.php
+```
+
 ### References:
 
 - https://www.elastic.co/guide/en/beats/packetbeat/current/kibana-queries-filters.html
