@@ -60,6 +60,8 @@ Nginx Access Logs:
 
 ```
 nginx.access.response_code:[200 TO 301] AND nginx.access.geoip.country_iso_code:ZA AND -nginx.access.url:*.css?* AND -nginx.access.url:*.js?* AND -nginx.access.url:\/ AND -nginx.access.url:\/wp-login.php
+
+-nginx.access.url:*.js?* AND -nginx.access.url:*.css?* AND -nginx.access.url: \/author* AND -nginx.access.url: \/rss\/ AND fields.blog_name:sysadmins AND nginx.access.response_code:[200 TO 309]
 ```
 
 ### References:
